@@ -4,6 +4,7 @@ A collection of AI study sessions, workshops, and event notes.
 
 | Date | Topic & Markdown Document | Title Image |
 | :--- | :--- | :---: |
+| **2026-12-12** | [Gemma] 🇰🇷 [DevFest Incheon](20261212.DevFest%20Incheon.md) | <img src="20261212.DevFest%20Incheon.png" width="360" alt="DevFest Incheon" /> |
 | **2026-10-29** | [Gemini] 🇺🇸 [GDG Shibuya](20261029.GDG%20Shibuya.md) | <img src="20261029.GDG%20Shibuya.png" width="360" alt="GDG Shibuya" /> |
 | **2026-10-17** | [Gemini] 🇰🇷 [KR Dev Community Summit](20261017.KR%20Dev%20Community%20Summit.md) | <img src="20261017.KR%20Dev%20Community%20Summit.png" width="360" alt="KR Dev Community Summit" /> |
 | **2026-10-13** | [Gemma] 🇯🇵 [Cloud OnAir](20261013.Cloud%20OnAir.md) | <img src="20261013.Cloud%20OnAir.gif" width="360" alt="Cloud OnAir" /> |
